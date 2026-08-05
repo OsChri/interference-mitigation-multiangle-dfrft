@@ -1,0 +1,23 @@
+# editors, caches, local scratch
+.idea*
+.bsync*
+.claude/settings.local.json
+CLAUDE.md
+*__pycache__
+*.pyc
+logs/*
+/saved_models/*
+wandb/*
+/to_del/
+
+# raw radar simulation output and the script preprocessing it into data/sample0001.npz;
+# both operate on the unpublished dataset and are therefore not part of this repository
+*.mat
+preprocess_raw_data.py
+
+# the signal of Fig. 1 is hardcoded in run_ma_dfrft.py, so this local copy is not needed
+ma_dfrft_plot.npy
+
+# the papers themselves are linked from the README instead of committed
+frac_IM_arxiv.pdf
+multiangle_periodic_arxiv.pdf
